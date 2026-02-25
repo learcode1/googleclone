@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fazer login nas Contas Google</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='s.css') }}"/>
+    <script src="{{ url_for('static', filename='j.js') }}">  </script>
+</html>
+<body>
+    <div class="log">
+         <img src="{{ url_for('static', filename='icon.png') }}" class="icon">
+        <p style="font-size: 40px; margin-top:0">Faça Login</p>
+        <p style="font-size: 20px; margin-top: -20px">Use sua Conta do Google</p>
+        <form action="/enviar" method="POST">
+        <div class="email">
+            <input style="margin-top: 15px;" type="text" name="email" id="em" placeholder=" "  required>
+            <label for="em">E-mail</label>
+        </div>    
+        <p style="color:#A8C7FA">Esqueceu o e-mail?</p>
+        </br>
+        </br>
+        <p>Não está no seu computador? Use o modo visitante para fazer login com privacidade.<span style="color: #A8C7FA"> Saiba como usar o modo visitante.</span></p>
+        <br>
+
+        <div class="bt">
+            <button onclick="env()" class="avancar">Avançar</button>
+        </div>
+    </form>
+    </div>
+    
+</body>
+</html>

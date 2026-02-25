@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='2.css') }}">
+    <script src="{{ url_for('static', filename='s.js') }}">  </script>
+    <title>Olá!</title>
+</head>
+<body>
+    <div class="log">
+         <img src="{{ url_for('static', filename='icon.png') }}" class="icon">
+        <p style="font-size: 40px; margin-top:0">Olá!</p>
+
+     
+
+        <p style="font-size: 20px; margin-top: -20px">Para continuar, primeiro confirme sua identidade</p>
+        <form action="/validar" method="POST">
+            <div class="email">
+                <input style="margin-top: 15px;" type="password" name="senha" id="em" placeholder=" "  required>
+                <label for="em">Digite sua senha</label>
+            </div>    
+            <input type="checkbox"> Mostrar senha</input>
+            <br>
+
+            <div class="bt">
+                <button type="submit" onclick="env()" class="avancar">Avançar</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
